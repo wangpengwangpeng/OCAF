@@ -1,0 +1,68 @@
+name: blender
+description: Blender 是一个开源的3D创作套件，它支持整个3D流水线—建模、绑定、动画、模拟、渲染、合成和运动跟踪，甚至视频编辑和游戏创建。
+version: 5.0.1
+author: OCAF (LLM Generated)
+executable: "C:\\Program Files\\Blender Foundation\\Blender 5.0\\blender.exe"
+commands:
+  version:
+    description: 打印 Blender 版本
+  background:
+    description: 在后台运行（无图形用户界面）
+  python:
+    description: 运行 Python 脚本文件
+    params:
+      - name: file
+        type: string
+        required: True
+        description: 要运行的 Python 脚本文件路径
+  python-expr:
+    description: 运行 Python 表达式
+    params:
+      - name: expr
+        type: string
+        required: True
+        description: 要执行的 Python 表达式
+  render-frame:
+    description: 渲染特定帧
+    params:
+      - name: frame
+        type: number
+        required: True
+        description: 要渲染的帧号
+  render-output:
+    description: 设置渲染输出路径
+    params:
+      - name: path
+        type: string
+        required: True
+        description: 渲染输出的路径
+  engine:
+    description: 设置渲染引擎（CYCLES, BLENDER_EEVEE）
+    params:
+      - name: engine
+        type: string
+        required: True
+        description: 渲染引擎类型
+  scene:
+    description: 设置场景名称
+    params:
+      - name: name
+        type: string
+        required: True
+        description: 场景名称
+  threads:
+    description: 设置渲染线程数
+    params:
+      - name: num
+        type: number
+        required: True
+        description: 渲染线程数
+  verbose:
+    description: 设置日志级别
+    params:
+      - name: level
+        type: number
+        required: True
+        description: 日志级别
+  enable-auto-exec:
+    description: 启用 Python 脚本的自动执行

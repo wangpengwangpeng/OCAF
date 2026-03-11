@@ -1,0 +1,25 @@
+# OCAF Batch Tools List
+# 常用 CLI 工具
+
+# 基础工具
+python
+node
+npm
+git
+powershell
+curl
+
+# 压缩工具
+7z
+tar
+zip
+
+# 网络工具
+ping
+ipconfig
+netstat
+
+# 系统工具
+tasklist
+dir
+type

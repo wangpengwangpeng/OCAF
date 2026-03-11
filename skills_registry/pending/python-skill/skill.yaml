@@ -1,0 +1,36 @@
+name: python
+description: Auto-generated Skill for python
+version: 1.0.0
+author: OCAF (Auto-generated)
+executable: C:\Users\wangp\AppData\Local\Programs\Python\Python312\python.exe
+commands:
+  usage::
+    description: python [option] ... [-c cmd | -m mod | file | -] [arg] ...
+  Options:
+    description: (and corresponding environment variables):
+  bytes/bytearray:
+    description: with str or bytes with int. (-bb: issue errors)
+  debug:
+    description: builds); also PYTHONDEBUG=x
+  if:
+    description: stdin does not appear to be a terminal; also PYTHONINSPECT=x
+  .pyc:
+    description: extension
+  PYTHONSAFEPATH:
+    description: Command
+  this:
+    description: option has no effect on stdin; also PYTHONUNBUFFERED=x
+  can:
+    description: be supplied multiple times to increase verbosity
+  when:
+    description: given twice, print more information about the build
+  also:
+    description: PYTHONWARNINGS=arg
+  control:
+    description: how Python invalidates hash-based .pyc files
+  Arguments::
+    description: Command
+  file:
+    description: : program read from script file
+  arg:
+    description: ...: arguments passed to program in sys.argv[1:]

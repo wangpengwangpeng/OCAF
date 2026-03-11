@@ -1,0 +1,10 @@
+{
+  "name": "@openclaw/git-skill",
+  "version": "1.0.0",
+  "description": "LLM-generated Skill for git",
+  "main": "index.js",
+  "author": "OCAF (LLM Generated)",
+  "license": "MIT",
+  "dependencies": {},
+  "keywords": ["openclaw", "skill", "git"]
+}

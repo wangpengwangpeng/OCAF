@@ -1,0 +1,10 @@
+{
+  "name": "@openclaw/python-skill",
+  "version": "1.0.0",
+  "description": "Auto-generated Skill for python",
+  "main": "index.js",
+  "author": "OCAF (Auto-generated)",
+  "license": "MIT",
+  "dependencies": {},
+  "keywords": ["openclaw", "skill", "python"]
+}

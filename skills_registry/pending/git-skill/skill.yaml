@@ -1,0 +1,101 @@
+name: git
+description: Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+version: 1.0.0
+author: OCAF (LLM Generated)
+executable: C:\Program Files\Git\cmd\git.exe
+commands:
+  clone:
+    description: Clone a repository into a new directory
+    params:
+      - name: path
+        type: string
+        required: False
+        description: The path where the repository should be cloned
+  init:
+    description: Create an empty Git repository or reinitialize an existing one
+  add:
+    description: Add file contents to the index
+    params:
+      - name: file
+        type: string
+        required: False
+        description: The file(s) to add to the index
+  mv:
+    description: Move or rename a file, a directory, or a symlink
+    params:
+      - name: source
+        type: string
+        required: False
+        description: The source file/directory/symlink
+      - name: destination
+        type: string
+        required: False
+        description: The destination path
+  restore:
+    description: Restore working tree files
+    params:
+      - name: file
+        type: string
+        required: False
+        description: The file(s) to restore
+  rm:
+    description: Remove files from the working tree and from the index
+    params:
+      - name: file
+        type: string
+        required: False
+        description: The file(s) to remove
+  bisect:
+    description: Use binary search to find the commit that introduced a bug
+  diff:
+    description: Show changes between commits, commit and working tree, etc
+  grep:
+    description: Print lines matching a pattern
+  log:
+    description: Show commit logs
+  show:
+    description: Show various types of objects
+  status:
+    description: Show the working tree status
+  backfill:
+    description: Download missing objects in a partial clone
+  branch:
+    description: List, create, or delete branches
+    params:
+      - name: branch_name
+        type: string
+        required: False
+        description: The name of the branch
+  commit:
+    description: Record changes to the repository
+  merge:
+    description: Join two or more development histories together
+    params:
+      - name: branch
+        type: string
+        required: False
+        description: The branch to merge into the current branch
+  rebase:
+    description: Reapply commits on top of another base tip
+  reset:
+    description: Set `HEAD` or the index to a known state
+  switch:
+    description: Switch branches
+    params:
+      - name: branch
+        type: string
+        required: False
+        description: The branch to switch to
+  tag:
+    description: Create, list, delete or verify tags
+    params:
+      - name: tag_name
+        type: string
+        required: False
+        description: The name of the tag
+  fetch:
+    description: Download objects and refs from another repository
+  pull:
+    description: Fetch from and integrate with another repository or a local branch
+  push:
+    description: Update remote refs along with associated objects
